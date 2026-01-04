@@ -1,4 +1,4 @@
-# 🔐 Hash Docs to Blockchain
+# Hash Docs to Blockchain
 **File Authenticity Proof using Polygon Blockchain (Amoy Testnet)**
 
 ---
@@ -52,7 +52,7 @@ This project aims to:
 
 ---
 
-## 🧠 How the System Works (High Level)
+## How the System Works (High Level)
 
 ```
 Upload File
@@ -66,9 +66,9 @@ Save Metadata to MongoDB
 Verify File by Re-hashing & Comparing
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 🔹 Backend
+### Backend
 
 * Node.js
 * Express.js
@@ -78,13 +78,13 @@ Verify File by Re-hashing & Comparing
 * MongoDB Atlas
 * Polygon Amoy Testnet
 
-### 🔹 Frontend
+### Frontend
 
 * React.js (Vite)
 * Fetch API
 * CSS 
 
-### 🔹 Blockchain
+### Blockchain
 
 * Solidity Smart Contract
 * Polygon Amoy Testnet
